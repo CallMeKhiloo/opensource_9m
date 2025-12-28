@@ -4,3 +4,4 @@ This is for the rebase
 dummy1
 dummy2
 dummy3
+This is for reflog
