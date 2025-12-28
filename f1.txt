@@ -1,3 +1,6 @@
 hello iti
 secret=conflict
 This is for the rebase
+dummy1
+dummy2
+dummy3
